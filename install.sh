@@ -23,6 +23,15 @@ echo "synced: .cursor/rules/adlc-core.mdc"
 echo "synced: .cursor/principles/ ($(ls "$HERE"/principles/*.md | wc -l | tr -d ' ') principles)"
 echo "synced: .cursor/playbooks/  ($(ls "$HERE"/playbooks/*.md | wc -l | tr -d ' ') playbooks)"
 
+# Claude Code reads .claude/commands, not .cursor/commands — mirror the
+# commands there when the repo uses Claude Code. Principles/playbooks stay
+# under .cursor/ (plain files; any harness can read them at those paths).
+if [ -d "$TARGET/.claude" ]; then
+  mkdir -p "$TARGET/.claude/commands"
+  cp "$HERE"/cursor/commands/*.md "$TARGET/.claude/commands/"
+  echo "synced: .claude/commands/ (Claude Code slash commands)"
+fi
+
 # Per-project layer — seeded once, never overwritten
 seed() { # seed <source> <dest> <label>
   if [ -e "$2" ]; then
