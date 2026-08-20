@@ -1,0 +1,19 @@
+---
+description: {{PROJECT NAME}} boundaries — stack, deps, module ownership
+globs: "{{*.py or src/**/* — the files these rules govern}}"
+alwaysApply: false
+---
+
+# {{PROJECT NAME}} conventions
+
+<!-- Encode the FROZEN decisions — the things an agent must not reopen.
+     Example lines from support-agent:
+     - "Stack: Python 3.12, Claude tool loop, FastAPI webhook. No LangChain, no vector DB."
+     - "whatsapp_gateway.py is the only WhatsApp-aware module."
+     - "Approved deps stay pinned in requirements.txt."
+     - "Offline tests must stay green: python test_local.py" -->
+
+- Stack: {{...}}
+- Approved deps: {{...}}
+- Module ownership: {{which file owns which integration}}
+- Tests that must stay green: {{...}}

@@ -1,0 +1,26 @@
+---
+description: Core norms — the loop, the principles, work of record, proof
+alwaysApply: true
+---
+
+# How we work
+
+The loop is four commands: `/spec → /build → /review → /deploy`.
+Full operating doc: `ADLC.md` at the repo root.
+
+**Principles are binding.** `.cursor/principles/` holds the named engineering
+values (prove-it-works, fail-closed, smallest-change, ask-dont-guess,
+root-causes). Commands cite them; violating one is a review finding.
+
+Always-on rules:
+
+- **No issue, no code.** Every meaningful change traces to a Linear issue.
+  Tiny fixes in an open IDE session are the only exception.
+- **Risk tiers gate merges.** T1 (docs/tests) → `t1-automerge`. T2 (product
+  code) → human `approve-merge`. T3 (this repo's sensitive paths — see
+  ADLC.md) → plan before code + domain review.
+- **Every PR carries proof** — real output, plus an honest note on what was
+  not verified.
+- **Respect the contracts.** `AGENTS.md`, `BUGBOT.md`, and `.cursor/rules/`
+  are binding. Extending a hardened path beats reintroducing a shortcut.
+- **No secrets anywhere** — not in code, commits, PR text, or chat.
