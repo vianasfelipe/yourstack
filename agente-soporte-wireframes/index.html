@@ -9,126 +9,35 @@
     header { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #d9d7d0; padding: 16px 24px; z-index: 1; }
     h1 { margin: 0 0 8px; font-size: 20px; }
     .note { margin: 0 0 8px; color: #5c5c5c; font-size: 14px; }
-    nav a { margin-right: 16px; color: #1f1f1f; }
+    nav a { margin-right: 16px; color: inherit; }
     main { max-width: 1440px; margin: 0 auto; padding: 24px; }
     section { margin: 0 0 48px; }
     h2 { font-size: 18px; margin: 0 0 12px; }
-    .frame { background: #fff; border: 1px solid #d9d7d0; }
+    iframe { width: 100%; height: 640px; border: 1px solid #d9d7d0; background: #fff; display: block; }
   </style>
 </head>
 <body>
   <header>
     <h1>Agente de soporte — marcos</h1>
-    <p class="note">Lo-fi. Mismos marcos A / B / C. Sin login.</p>
+    <p class="note">Lo-fi. PNG original. Sin login.</p>
     <nav>
       <a href="#A">A. Marco</a>
       <a href="#B">B. Cliente en el header</a>
-      <a href="#C">C. Cliente en la p&#225;gina</a>
+      <a href="#C">C. Cliente en la página</a>
     </nav>
   </header>
   <main>
     <section id="A">
       <h2>A. Marco</h2>
-      <div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="100%" role="img">
-  <rect width="1400" height="820" fill="#f8f7f3"/>
-  <rect x="24" y="72" width="1352" height="724" rx="6" fill="#fff" stroke="#282828" stroke-width="2"/>
-  <rect x="24" y="72" width="220" height="724" fill="#ecebe6" stroke="#282828" stroke-width="2"/>
-  <text x="42" y="104" font-size="13" font-weight="700" fill="#202020">Agente de soporte</text>
-  <text x="42" y="122" font-size="11" fill="#6e6e6e">consola operador</text>
-  <rect x="36" y="150" width="196" height="36" rx="4" fill="#dcdbd4" stroke="#282828" stroke-width="1"/>
-  <text x="50" y="174" font-size="14" font-weight="700" fill="#202020">Tablero</text>
-  <rect x="36" y="196" width="196" height="36" rx="4" fill="none" stroke="#282828" stroke-width="1"/>
-  <text x="50" y="220" font-size="14" font-weight="400" fill="#202020">Conversaciones</text>
-  <text x="42" y="760" font-size="11" fill="#6e6e6e">sin Admin</text>
-  <text x="42" y="778" font-size="11" fill="#6e6e6e">sin claves aqu&#237;</text>
-  <rect x="244" y="72" width="1132" height="52" fill="#fff" stroke="#282828" stroke-width="2"/>
-  <text x="256" y="132" font-size="14" font-weight="700" fill="#202020">Agente de soporte</text>
-  <rect x="430" y="114" width="68" height="22" rx="4" fill="#fff" stroke="#282828"/><text x="440" y="130" font-size="12" fill="#202020">prueba</text><rect x="508" y="114" width="172" height="22" rx="4" fill="#fff" stroke="#282828"/><text x="518" y="130" font-size="12" fill="#202020">WhatsApp: sin datos</text>
-  <text x="1188" y="132" font-size="13" font-weight="700" fill="#202020">F. Viana</text>
-  <text x="1268" y="132" font-size="13" fill="#6e6e6e">Cerrar sesi&#243;n</text>
-  <rect x="244" y="124" width="1132" height="672" fill="none" stroke="#282828" stroke-width="2"/>
-  <defs>
-    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="10" stroke="#d2d0c8" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect x="262" y="142" width="1096" height="636" fill="url(#hatch)" stroke="#282828"/>
-  <text x="810" y="460" text-anchor="middle" font-size="16" fill="#6e6e6e">contenido de la p&#225;gina  &#183;  no forma parte de este marco</text>
-  <rect x="262" y="700" width="520" height="70" fill="#fff" stroke="#282828"/>
-  <text x="274" y="722" font-size="12" font-weight="700" fill="#202020">WhatsApp (valor real, no inventar):</text>
-  <text x="274" y="742" font-size="13" fill="#202020">en l&#237;nea   &#183;   sin datos   &#183;   error</text>
-  <text x="274" y="760" font-size="12" fill="#6e6e6e">Este marco muestra &#8220;sin datos&#8221;. No hay bot&#243;n primario en el header.</text>
-</svg></div>
+      <iframe src="a.html" title="A. Marco" loading="eager"></iframe>
     </section>
     <section id="B">
       <h2>B. Cliente en el header</h2>
-      <div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="100%" role="img">
-  <rect width="1400" height="820" fill="#f8f7f3"/>
-  <rect x="24" y="72" width="1352" height="724" rx="6" fill="#fff" stroke="#282828" stroke-width="2"/>
-  <rect x="24" y="72" width="220" height="724" fill="#ecebe6" stroke="#282828" stroke-width="2"/>
-  <text x="42" y="104" font-size="13" font-weight="700" fill="#202020">Agente de soporte</text>
-  <text x="42" y="122" font-size="11" fill="#6e6e6e">consola operador</text>
-  <rect x="36" y="150" width="196" height="36" rx="4" fill="none" stroke="#282828" stroke-width="1"/>
-  <text x="50" y="174" font-size="14" font-weight="400" fill="#202020">Tablero</text>
-  <rect x="36" y="196" width="196" height="36" rx="4" fill="#dcdbd4" stroke="#282828" stroke-width="1"/>
-  <text x="50" y="220" font-size="14" font-weight="700" fill="#202020">Conversaciones</text>
-  <text x="42" y="760" font-size="11" fill="#6e6e6e">sin Admin</text>
-  <text x="42" y="778" font-size="11" fill="#6e6e6e">sin claves aqu&#237;</text>
-  <rect x="244" y="72" width="1132" height="52" fill="#fff" stroke="#282828" stroke-width="2"/>
-  <text x="256" y="132" font-size="14" font-weight="700" fill="#202020">Agente de soporte</text>
-  <rect x="430" y="114" width="68" height="22" rx="4" fill="#fff" stroke="#282828"/><text x="440" y="130" font-size="12" fill="#202020">prueba</text><rect x="508" y="114" width="172" height="22" rx="4" fill="#fff" stroke="#282828"/><text x="518" y="130" font-size="12" fill="#202020">WhatsApp: sin datos</text><rect x="690" y="114" width="228" height="22" rx="4" fill="#fff" stroke="#282828"/><text x="700" y="130" font-size="12" fill="#202020">Cliente: Transportes Andes</text>
-  <text x="1188" y="132" font-size="13" font-weight="700" fill="#202020">F. Viana</text>
-  <text x="1268" y="132" font-size="13" fill="#6e6e6e">Cerrar sesi&#243;n</text>
-  <rect x="244" y="124" width="1132" height="672" fill="none" stroke="#282828" stroke-width="2"/>
-  <rect x="244" y="124" width="1132" height="48" fill="#fff" stroke="#282828"/>
-  <text x="260" y="156" font-size="16" font-weight="700" fill="#202020">Conversaciones</text>
-  <rect x="1220" y="134" width="140" height="28" rx="4" fill="#202020"/>
-  <text x="1290" y="153" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Asignar cliente</text>
-  <line x1="524" y1="172" x2="524" y2="796" stroke="#282828" stroke-width="2"/>
-  <text x="260" y="196" font-size="11" fill="#6e6e6e">lista</text>
-  <rect x="256" y="210" width="256" height="44" rx="4" fill="#dcdbd4" stroke="#282828"/><text x="268" y="238" font-size="13" font-weight="700" fill="#202020">Transportes Andes</text><rect x="256" y="264" width="256" height="44" rx="4" fill="#fff" stroke="#282828"/><text x="268" y="292" font-size="13" font-weight="400" fill="#202020">Cliente B</text><rect x="256" y="318" width="256" height="44" rx="4" fill="#fff" stroke="#282828"/><text x="268" y="346" font-size="13" font-weight="400" fill="#202020">Cliente C</text>
-  <text x="556" y="196" font-size="11" fill="#6e6e6e">conversaci&#243;n abierta</text>
-  <rect x="556" y="210" width="800" height="64" rx="4" fill="#fffaf0" stroke="#282828"/>
-  <text x="568" y="236" font-size="13" font-weight="700" fill="#202020">El nombre &#8220;Transportes Andes&#8221; tambi&#233;n est&#225; en el header.</text>
-  <text x="568" y="256" font-size="12" fill="#6e6e6e">El header deja de ser solo chrome: cambia al cambiar de conversaci&#243;n.</text>
-  <rect x="556" y="290" width="324" height="40" rx="4" fill="#fff" stroke="#282828"/><text x="568" y="316" font-size="12" fill="#6e6e6e">mensaje</text><rect x="1012" y="342" width="324" height="40" rx="4" fill="#fff" stroke="#282828"/><text x="1024" y="368" font-size="12" fill="#6e6e6e">respuesta</text><rect x="556" y="394" width="324" height="40" rx="4" fill="#fff" stroke="#282828"/><text x="568" y="420" font-size="12" fill="#6e6e6e">mensaje</text>
-</svg></div>
+      <iframe src="b.html" title="B. Cliente en el header" loading="eager"></iframe>
     </section>
     <section id="C">
-      <h2>C. Cliente en la p&#225;gina</h2>
-      <div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="100%" role="img">
-  <rect width="1400" height="820" fill="#f8f7f3"/>
-  <rect x="24" y="72" width="1352" height="724" rx="6" fill="#fff" stroke="#282828" stroke-width="2"/>
-  <rect x="24" y="72" width="220" height="724" fill="#ecebe6" stroke="#282828" stroke-width="2"/>
-  <text x="42" y="104" font-size="13" font-weight="700" fill="#202020">Agente de soporte</text>
-  <text x="42" y="122" font-size="11" fill="#6e6e6e">consola operador</text>
-  <rect x="36" y="150" width="196" height="36" rx="4" fill="none" stroke="#282828" stroke-width="1"/>
-  <text x="50" y="174" font-size="14" font-weight="400" fill="#202020">Tablero</text>
-  <rect x="36" y="196" width="196" height="36" rx="4" fill="#dcdbd4" stroke="#282828" stroke-width="1"/>
-  <text x="50" y="220" font-size="14" font-weight="700" fill="#202020">Conversaciones</text>
-  <text x="42" y="760" font-size="11" fill="#6e6e6e">sin Admin</text>
-  <text x="42" y="778" font-size="11" fill="#6e6e6e">sin claves aqu&#237;</text>
-  <rect x="244" y="72" width="1132" height="52" fill="#fff" stroke="#282828" stroke-width="2"/>
-  <text x="256" y="132" font-size="14" font-weight="700" fill="#202020">Agente de soporte</text>
-  <rect x="430" y="114" width="68" height="22" rx="4" fill="#fff" stroke="#282828"/><text x="440" y="130" font-size="12" fill="#202020">prueba</text><rect x="508" y="114" width="172" height="22" rx="4" fill="#fff" stroke="#282828"/><text x="518" y="130" font-size="12" fill="#202020">WhatsApp: sin datos</text>
-  <text x="1188" y="132" font-size="13" font-weight="700" fill="#202020">F. Viana</text>
-  <text x="1268" y="132" font-size="13" fill="#6e6e6e">Cerrar sesi&#243;n</text>
-  <rect x="244" y="124" width="1132" height="672" fill="none" stroke="#282828" stroke-width="2"/>
-  <rect x="244" y="124" width="1132" height="48" fill="#fff" stroke="#282828"/>
-  <text x="260" y="156" font-size="16" font-weight="700" fill="#202020">Conversaciones</text>
-  <rect x="1220" y="134" width="140" height="28" rx="4" fill="#202020"/>
-  <text x="1290" y="153" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Asignar cliente</text>
-  <line x1="524" y1="172" x2="524" y2="796" stroke="#282828" stroke-width="2"/>
-  <text x="260" y="196" font-size="11" fill="#6e6e6e">lista</text>
-  <rect x="256" y="210" width="256" height="44" rx="4" fill="#dcdbd4" stroke="#282828"/><text x="268" y="238" font-size="13" font-weight="700" fill="#202020">Transportes Andes</text><rect x="256" y="264" width="256" height="44" rx="4" fill="#fff" stroke="#282828"/><text x="268" y="292" font-size="13" font-weight="400" fill="#202020">Cliente B</text><rect x="256" y="318" width="256" height="44" rx="4" fill="#fff" stroke="#282828"/><text x="268" y="346" font-size="13" font-weight="400" fill="#202020">Cliente C</text>
-  <text x="556" y="196" font-size="11" fill="#6e6e6e">p&#225;gina</text>
-  <text x="556" y="248" font-size="20" font-weight="700" fill="#202020">Transportes Andes</text>
-  <text x="556" y="270" font-size="13" fill="#6e6e6e">El header no cambia. El cliente vive aqu&#237;.</text>
-  <rect x="556" y="286" width="800" height="64" rx="4" fill="#ecf4ec" stroke="#282828"/>
-  <text x="568" y="312" font-size="13" font-weight="700" fill="#202020">Recomendaci&#243;n: C. Header = estado del sistema.</text>
-  <text x="568" y="332" font-size="12" fill="#6e6e6e">Producto, env, WhatsApp, usuario. El trabajo (cliente) es de la p&#225;gina.</text>
-  <rect x="556" y="368" width="324" height="40" rx="4" fill="#fff" stroke="#282828"/><text x="568" y="394" font-size="12" fill="#6e6e6e">mensaje</text><rect x="1012" y="420" width="324" height="40" rx="4" fill="#fff" stroke="#282828"/><text x="1024" y="446" font-size="12" fill="#6e6e6e">respuesta</text><rect x="556" y="472" width="324" height="40" rx="4" fill="#fff" stroke="#282828"/><text x="568" y="498" font-size="12" fill="#6e6e6e">mensaje</text>
-</svg></div>
+      <h2>C. Cliente en la página</h2>
+      <iframe src="c.html" title="C. Cliente en la página" loading="eager"></iframe>
     </section>
   </main>
 </body>
